@@ -18,7 +18,7 @@ if (account["name"].get<string>() == inputName)
             cout << "School: " << account["school"] << endl;
             cout << "Username: " << account["username"] << endl; 
             cout << "Password: " << account["password"] << endl; 
-            break;
+            return 0;
         }
 ```
 
