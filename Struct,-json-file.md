@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 
 ```
 for (const auto& account : outData)
@@ -22,3 +21,5 @@ if (account["name"].get<string>() == inputName)
             break;
         }
 ```
+
+`return 0`: nếu dùng thì sẽ thoát khỏi chương trình, khác với `break` . `break` chỉ thoát khỏi đoạn lệnh đang chạy, ví dụ thoát khỏi vòng lặp `for`, `while`, `do while`.
