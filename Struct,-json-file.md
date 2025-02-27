@@ -1,5 +1,5 @@
-
 <<<<<<< HEAD
+
 ```
 for (const auto& account : outData)
 ```
@@ -7,8 +7,7 @@ for (const auto& account : outData)
 * **`outData`**: là một mảng JSON
 * **`account`**: đại diện cho từng **đối tượng JSON** (một phần tử trong mảng `outData`).
 
-
-> Nếu `name` nhập vào giống với `inputName` thì in ra màn hình thông tin của người đó 
+> Nếu `name` nhập vào giống với `inputName` thì in ra màn hình thông tin của người đó
 
 ```
 if (account["name"].get<string>() == inputName)
@@ -23,5 +22,3 @@ if (account["name"].get<string>() == inputName)
             break;
         }
 ```
-=======
->>>>>>> aa28296eb107ad0b8c42ce277bcd0fb1e78630d9
