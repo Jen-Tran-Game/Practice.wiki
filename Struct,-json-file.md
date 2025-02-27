@@ -1,4 +1,5 @@
 
+<<<<<<< HEAD
 ```
 for (const auto& account : outData)
 ```
@@ -22,3 +23,5 @@ if (account["name"].get<string>() == inputName)
             break;
         }
 ```
+=======
+>>>>>>> aa28296eb107ad0b8c42ce277bcd0fb1e78630d9
